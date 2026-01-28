@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)file:///C:/Users/DELL/Downloads/index.html#about -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Narahari Venkata Sai Shriya  | Animated Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="./Narahari Venkata Sai Shriya _ Animated Portfolio_files/css2" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{background:#0f1221;color:#fff;scroll-behavior:smooth}
+
+/* HEADER */
+header{
+position:fixed;top:0;width:100%;z-index:1000;
+background:rgba(15,18,33,.9);
+backdrop-filter:blur(10px);
+padding:15px 40px;
+}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav a{color:#aaa;text-decoration:none;margin-left:20px}
+nav a:hover{color:#6c63ff}
+
+/* HERO */
+.hero{
+height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center
+}
+.hero h1{
+font-size:3.2rem;
+background:linear-gradient(90deg,#6c63ff,#4facfe);
+-webkit-background-clip:text;color:transparent;
+animation:slideDown 1.3s
+}
+.hero p{margin-top:15px;color:#ccc;animation:fadeUp 1.8s}
+@keyframes slideDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1}}
+
+.btn{
+display:inline-block;margin-top:25px;
+padding:12px 30px;border-radius:30px;
+background:#6c63ff;color:#fff;text-decoration:none
+}
+
+/* SECTIONS */
+section{padding:100px 10%;opacity:0;transform:translateY(40px);transition:1s}
+section.show{opacity:1;transform:none}
+section h2{color:#6c63ff;margin-bottom:30px;font-size:2.3rem}
+
+/* CONTACT INFO */
+.contact-info a{
+display:block;color:#ccc;text-decoration:none;margin:10px 0
+}
+.contact-info a:hover{color:#6c63ff}
+
+/* SKILLS */
+.skill{margin-bottom:20px}
+.skill span{display:flex;justify-content:space-between}
+.bar{
+background:#222;height:10px;border-radius:10px;overflow:hidden;margin-top:8px
+}
+.bar div{
+height:100%;background:#6c63ff;width:0;transition:1.5s
+}
+
+/* TIMELINE */
+.timeline{border-left:3px solid #6c63ff;padding-left:30px}
+.item{margin-bottom:40px}
+.item p{color:#bbb}
+
+/* PROJECTS */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+.card{
+background:#1b1e35;
+padding:25px;border-radius:18px;
+transition:.4s;cursor:pointer
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #6c63ff40
+}
+
+/* FOOTER */
+footer{text-align:center;padding:30px;color:#777}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<strong>Narahari Venkata Sai Shriya</strong>
+<div>
+<a href="file:///C:/Users/DELL/Downloads/index.html#about">About</a>
+<a href="file:///C:/Users/DELL/Downloads/index.html#skills">Skills</a>
+<a href="file:///C:/Users/DELL/Downloads/index.html#internships">Internships</a>
+<a href="file:///C:/Users/DELL/Downloads/index.html#projects">Projects</a>
+<a href="file:///C:/Users/DELL/Downloads/index.html#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Narahari Venkata Sai Shriya</h1>
+<p>Frontend &amp; Data Analytics Enthusiast</p>
+
+<a class="btn" href="https://drive.google.com/file/d/1bP4S5gZOOl8VPsJ8pNxxWUJ9GWXSYQi4/view" target="_blank">
+Download Resume
+</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="show">
+<h2>About Me</h2>
+<p>
+Driven and enthusiastic fresher with excellent communication and problem-solving skills, and a strong ability to work effectively in team environments. Looking for an entry-level opportunity to apply theoretical knowledge in real-world scenarios, enhance professional skills, and grow within a dynamic organization.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="show">
+<h2>Skills</h2>
+
+<div class="skill">
+<span><b>HTML / CSS / JavaScript</b><b>80%</b></span>
+<div class="bar"><div style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<span><b>Python &amp; Java (Basics)</b><b>65%</b></span>
+<div class="bar"><div style="width:65%"></div></div>
+</div>
+
+<div class="skill">
+<span><b>SQL</b><b>70%</b></span>
+<div class="bar"><div style="width:70%"></div></div>
+</div>
+
+<div class="skill">
+<span><b>Tableau / Power BI</b><b>85%</b></span>
+<div class="bar"><div style="width:85%"></div></div>
+</div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships" class="show">
+<h2>Internships</h2>
+<div class="timeline">
+
+<div class="item">
+<h3>Project Intern – Data Analytics (SmartBridge)</h3>
+<p>May 2025 – July 2025</p>
+<p>Analyzed 5,000+ records and built interactive Tableau dashboards.</p>
+</div>
+
+<div class="item">
+<h3>Project Intern – Power BI (Cognifyz)</h3>
+<p>July 2025 – August 2025</p>
+<p>Created Power BI dashboards improving insight visibility by 25%.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="show">
+<h2>Projects</h2>
+<div class="cards">
+
+<div class="card" onclick="openLink(&#39;https://github.com/shriyanarahari/Fish_Feeder&#39;)">
+<h3>Automated Fish Feeder</h3>
+<p>ESP32 + MQTT based automated feeding system.</p>
+</div>
+
+<div class="card" onclick="openLink(&#39;https://github.com/shriyanarahari/Smart_Irrigation_System&#39;)">
+<h3>Smart Irrigation System</h3>
+<p>IoT-based irrigation with real-time monitoring.</p>
+</div>
+
+<div class="card" onclick="openLink(&#39;https://github.com/shriyanarahari/Smart_Parking_System&#39;)">
+<h3>Smart Parking System</h3>
+<p>Arduino-based parking with real-time display.</p>
+</div>
+
+</div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies" class="show">
+<h2>Hobbies &amp; Interests</h2>
+
+<div class="hobbies">
+  <div class="hobby">
+    <span>🏸</span>
+    <h3>Playing Badminton</h3>
+  </div>
+
+  <div class="hobby">
+    <span>🍳</span>
+    <h3>Cooking</h3>
+  </div>
+
+  <div class="hobby">
+    <span>🎬🎧</span>
+    <h3>Watching Movies &amp; Podcasts</h3>
+  </div>
+
+  <div class="hobby">
+    <span>✈️</span>
+    <h3>Traveling</h3>
+  </div>
+</div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="show">
+<h2>Contact</h2>
+<div class="contact-info">
+<a href="tel:7780148316">📞 7780148316</a>
+<a href="mailto:shriyanarahari11804@gmail.com">📧 shriyanarahari11804@gmail.com</a>
+<a href="https://www.linkedin.com/in/shriya-narahari-227749258" target="_blank">🔗 LinkedIn</a>
+<a href="https://github.com/shriyanarahari" target="_blank">💻 GitHub</a>
+</div>
+</section>
+
+<footer>
+© 2026 Shriya Narahari | Animated Resume Portfolio
+</footer>
+
+<script>
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-120){
+sec.classList.add("show");
+}
+});
+});
+
+function openLink(url){
+window.open(url,"_blank");
+}
+</script>
+
+
+
+</body></html>
